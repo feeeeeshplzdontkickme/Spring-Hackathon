@@ -175,7 +175,7 @@ main > section {
 /* L1: Track cards              My choice: Grid */
 .track-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(1, 1fr);
   gap: 24px;
 }
 
@@ -190,7 +190,7 @@ main > section {
 /* L3: Past winners gallery     My choice: grid */
 .winners-grid{
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 16px;
 }
 
@@ -208,13 +208,33 @@ main > section {
    ========================================================== */
 
 /* M1: Flexible images */
+@media (min-width: 600px) {
+  .track-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 
-
+  img {
+    max-width: 100%;
+    height: auto;
+  }
 /* M2: Track cards, mobile-first */
-
-
+@media (min-width: 600px) {
+  .track-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+}
+@media (min-width: 900px) {
+  .track-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+}
 /* M3: Gallery, mobile-first */
-
+@media (min-width: 900px) {
+  .winners-grid{
+  grid-template-columns: repeat(3, 1fr);
+}
+}
 
 /* ==========================================================
    PART 3: NAVIGATION
